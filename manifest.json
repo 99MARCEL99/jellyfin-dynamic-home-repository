@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/99MARCEL99/jellyfin-dynamic-home-repository/main/dynamic-home-plugin.png",
     "versions": [
       {
+        "version": "1.0.1.42",
+        "changelog": "TV performance mode, stage 3: in Jellyfin's TV layout card artwork is requested in the size of Jellyfin's TV cards at a lower quality, the hero image at most 1280 px wide, and Dynamic Home's panels have no blur, shadows or transitions. On every platform the \"Details\" buttons of the hero and of the surprise result now open the title through Jellyfin's router like its own links, so a title opened again shows a fresh details page instead of an older cached one.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/99MARCEL99/jellyfin-dynamic-home-repository/releases/download/v1.0.1.42/Jellyfin.Plugin.DynamicHome-1.0.1.42.zip",
+        "checksum": "65c7b38543c2bf8cf5c5c2c0177dee7b",
+        "timestamp": "2026-11-28T22:33:11Z"
+      },
+      {
         "version": "1.0.1.41",
         "changelog": "TV performance mode, stage 2: in Jellyfin's TV layout the rows no longer use Jellyfin's emby-scroller, whose start-up measurements forced a full style recalculation of the page per row; a plain row frame centres the focused card the same way. The first four rows are built at once, later ones when they come near the screen, and a row starts with twelve cards and gets more when the focus nears its end. \"Alle Favoriten\" is the last card of its row instead of an extra stop between the rows, and background updates wait until the remote has been idle briefly. Desktop and phones are unchanged.",
         "targetAbi": "12.1.0.0",
