@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/99MARCEL99/jellyfin-dynamic-home-repository/main/dynamic-home-plugin.png",
     "versions": [
       {
+        "version": "1.0.1.41",
+        "changelog": "TV performance mode, stage 2: in Jellyfin's TV layout the rows no longer use Jellyfin's emby-scroller, whose start-up measurements forced a full style recalculation of the page per row; a plain row frame centres the focused card the same way. The first four rows are built at once, later ones when they come near the screen, and a row starts with twelve cards and gets more when the focus nears its end. \"Alle Favoriten\" is the last card of its row instead of an extra stop between the rows, and background updates wait until the remote has been idle briefly. Desktop and phones are unchanged.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/99MARCEL99/jellyfin-dynamic-home-repository/releases/download/v1.0.1.41/Jellyfin.Plugin.DynamicHome-1.0.1.41.zip",
+        "checksum": "5038f084e022ab574651f279d541c49c",
+        "timestamp": "2026-11-28T18:02:34Z"
+      },
+      {
         "version": "1.0.1.40",
         "changelog": "TV performance mode for Jellyfin's TV layout (LG webOS, Samsung Tizen and other TV browsers): every card is one focus target with Jellyfin's focus frame, rows have no arrow buttons, the focus starts on the first card, artwork is loaded only for cards on or near the screen, and while a details page is shown the home page takes no part in style work, which makes opening titles faster. The new setting \"TV-Leistungsmodus\" (Automatic, Always, Never) controls it; desktop and phones are unchanged.",
         "targetAbi": "12.1.0.0",
