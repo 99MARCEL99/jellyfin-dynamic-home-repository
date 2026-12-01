@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/99MARCEL99/jellyfin-dynamic-home-repository/main/dynamic-home-plugin.png",
     "versions": [
       {
+        "version": "1.0.1.43",
+        "changelog": "Row positions after Back on desktop: Jellyfin's row scroller slid a row whose position Dynamic Home had just restored smoothly back to its start whenever the row's frame changed its size, for example when the home page is shown again. Dynamic Home now keeps the scroller's target at the row's position, so a restored row stays where it was and a resized window no longer resets Dynamic Home's rows. In Jellyfin's TV layout with a right-to-left language and the TV mode set to \"Nie\" (Never), a restored row no longer ends at its start.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/99MARCEL99/jellyfin-dynamic-home-repository/releases/download/v1.0.1.43/Jellyfin.Plugin.DynamicHome-1.0.1.43.zip",
+        "checksum": "062351c45b05d8ac8226526e313f2d73",
+        "timestamp": "2026-12-01T22:40:08Z"
+      },
+      {
         "version": "1.0.1.42",
         "changelog": "TV performance mode, stage 3: in Jellyfin's TV layout card artwork is requested in the size of Jellyfin's TV cards at a lower quality, the hero image at most 1280 px wide, and Dynamic Home's panels have no blur, shadows or transitions. On every platform the \"Details\" buttons of the hero and of the surprise result now open the title through Jellyfin's router like its own links, so a title opened again shows a fresh details page instead of an older cached one.",
         "targetAbi": "12.1.0.0",
